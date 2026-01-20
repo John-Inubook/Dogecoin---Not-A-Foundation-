@@ -159,3 +159,8 @@ Strive for continuous improvement in content quality and community engagement. S
 
 Remember that building an open and decentralized entity takes time and effort. Consistency, transparency, and a commitment to accurate information will be key to its success in informing and educating people effectively.
 
+
+The-Dogecoin-Foundation - Historical-Timeline
+Born in Good Faith, Hijacked by Fraudsters
+
+Full article here : https://open.substack.com/pub/johninubook/p/the-dogecoin-foundation-historical?utm_campaign=post-expanded-share&utm_medium=web
